@@ -1,23 +1,23 @@
 // Salon Configuration - Easy to customize
 export const salonConfig = {
   // Branding
-  name: "Blonde Me",
+  name: "The Factory",
   tagline: "Salon",
-  fullName: "Blonde Me Salon",
+  fullName: "The Factory Salon",
   description: "Hair is not merely styled. It is thoughtfully designed.",
   heroDescription: "Experience the epitome of luxury hair and beauty services in an atmosphere designed to inspire and transform.",
   
   // Contact
-  phone: "+91 7039694479",
-  email: "hello@blondemesalon.com",
-  address: "Shop No 10, B-wing, Klassic Tower, near Wockhardt Hospitals, RTO Colony, Agripada, Mumbai, Maharashtra 400011",
+  phone: "+91 9105070705",
+  email: "hello@thefactorysalon.com",
+  address: "PLOT NO. 59 & 60, 1ST FLOOR, AAI MATA CHOWK, beside HASTI BAKERY, Mahendra Park Society, Parvat Patiya, Surat, Gujarat 395010",
   
   // Social Media
   social: {
-    instagram: "https://www.instagram.com/blondeme.salon?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
-    facebook: "https://facebook.com/blondemesalon",
-    whatsapp: "https://wa.me/917039694479",
-    googleReviews: "https://g.page/blondemesalon",
+    instagram: "https://instagram.com/thefactorysalonindia?igshid=ZDdkNTZiNTM=",
+    facebook: "https://facebook.com/thefactorysalonindia",
+    whatsapp: "https://wa.me/919105070705",
+    googleReviews: "https://g.page/thefactorysalonindia",
   },
   
   // Working Hours
@@ -45,8 +45,8 @@ export const salonConfig = {
     ],
   },
   
-  // Map Embed (Mumbai, Klassic Towers coordinate pin)
-  mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.2087323869275!2d72.8252277!3d18.9664539!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7ce394c8e7cc7%3A0x6b6df1ee8b248a31!2sKlassic%20Towers!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
+  // Map Embed (Surat, Parvat Patiya coordinates)
+  mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3720.0899017267156!2d72.8687786!3d21.1886121!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04fbc55555555%3A0x7d6f555555555555!2sAai%20Mata%20Chowk!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
 }
 
 // Services Data

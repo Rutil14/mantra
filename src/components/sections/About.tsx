@@ -103,7 +103,7 @@ export function About() {
             {/* Minimal Luxury Stamp */}
             <div className="absolute bottom-6 left-6 bg-background/95 backdrop-blur px-6 py-4 border border-border/50 shadow-sm hidden sm:block">
               <p className="text-[10px] tracking-[0.3em] uppercase text-gold">Est. 2011</p>
-              <p className="font-serif text-sm tracking-wider text-foreground mt-0.5">Blonde Me Salon</p>
+              <p className="font-serif text-sm tracking-wider text-foreground mt-0.5">The Factory Salon</p>
             </div>
           </motion.div>
 
@@ -122,7 +122,7 @@ export function About() {
             </p>
 
             <p className="about-text-reveal text-muted-foreground text-base md:text-lg leading-relaxed mb-10 max-w-xl">
-              At Blonde Me Salon, every transformation begins with understanding individuality. 
+              At The Factory Salon, every transformation begins with understanding individuality. 
               We blend precision techniques, premium products, and modern artistry to create 
               looks that feel effortless, elegant, and uniquely personal.
             </p>
