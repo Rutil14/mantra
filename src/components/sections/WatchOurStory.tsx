@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Play, X } from 'lucide-react'
+import { salonConfig } from '@/config/salon'
 
 export function WatchOurStory() {
   const [isOpen, setIsOpen] = useState(false)
@@ -30,8 +31,7 @@ export function WatchOurStory() {
               {/* Play Button Overlay with luxury ripple animation */}
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="relative flex items-center justify-center">
-                  {/* Ripples */}
-                  <div className="absolute w-20 h-20 bg-gold/30 rounded-full animate-ping pointer-events-none opacity-75" />
+                  <div className="absolute w-24 h-24 bg-gold/20 rounded-full animate-ping pointer-events-none" style={{ animationDuration: '3s' }} />
                   <div className="absolute w-28 h-28 bg-gold/10 rounded-full animate-pulse pointer-events-none" />
                   
                   {/* Main Circle */}
@@ -48,7 +48,7 @@ export function WatchOurStory() {
 
               {/* Bottom Subtle Overlay Bar */}
               <div className="absolute bottom-4 left-6 right-6 flex justify-between text-[10px] tracking-[0.25em] text-cream/70 uppercase">
-                <span>AJ Makeover Experience</span>
+                <span>{salonConfig.fullName} Experience</span>
                 <span>02:15</span>
               </div>
             </div>
@@ -68,7 +68,7 @@ export function WatchOurStory() {
             </h2>
             
             <p className="text-muted-foreground text-base md:text-lg leading-relaxed mb-8">
-              Discover the artistry, passion, and transformation journey behind AJ Makeover Hair & Beauty Salon. 
+              Discover the artistry, passion, and transformation journey behind {salonConfig.fullName}. 
               Every service is crafted to enhance confidence and celebrate individuality.
             </p>
 
@@ -122,7 +122,7 @@ export function WatchOurStory() {
               <div className="w-full h-full">
                 <iframe
                   src={videoUrl}
-                  title="AJ Makeover Hair & Beauty Salon Story"
+                  title={`${salonConfig.fullName} Story`}
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                   allowFullScreen
                   className="w-full h-full border-0"

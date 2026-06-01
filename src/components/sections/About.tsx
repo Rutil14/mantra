@@ -3,6 +3,7 @@ import { motion, useScroll, useTransform } from 'framer-motion'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { Award, Sparkles, Users, Calendar } from 'lucide-react'
+import { salonConfig } from '@/config/salon'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -43,16 +44,17 @@ export function About() {
         }
       )
 
-      // Stats counter animation
+      // Stats card zoom-in fade-in animation
       gsap.fromTo(
         '.stat-item',
-        { y: 30, opacity: 0 },
+        { scale: 0.9, opacity: 0, y: 30 },
         {
-          y: 0,
+          scale: 1,
           opacity: 1,
+          y: 0,
           stagger: 0.1,
           duration: 0.8,
-          ease: 'power3.out',
+          ease: 'back.out(1.5)',
           scrollTrigger: {
             trigger: '.stats-container',
             start: 'top 85%',
@@ -103,7 +105,7 @@ export function About() {
             {/* Minimal Luxury Stamp */}
             <div className="absolute bottom-6 left-6 bg-background/95 backdrop-blur px-6 py-4 border border-border/50 shadow-sm hidden sm:block">
               <p className="text-[10px] tracking-[0.3em] uppercase text-gold">Est. 2011</p>
-              <p className="font-serif text-sm tracking-wider text-foreground mt-0.5">AJ Makeover Salon</p>
+              <p className="font-serif text-sm tracking-wider text-foreground mt-0.5">{salonConfig.fullName}</p>
             </div>
           </motion.div>
 
@@ -118,11 +120,11 @@ export function About() {
             </h2>
 
             <p className="about-text-reveal font-serif text-xl md:text-2xl font-light text-foreground/90 italic mb-8 leading-relaxed border-l border-gold pl-6 max-w-2xl">
-              &ldquo;Hair is not merely styled. It is thoughtfully designed.&rdquo;
+              &ldquo;{salonConfig.description}&rdquo;
             </p>
 
             <p className="about-text-reveal text-muted-foreground text-base md:text-lg leading-relaxed mb-10 max-w-xl">
-              At AJ Makeover Hair & Beauty Salon, every transformation begins with understanding individuality. 
+              At {salonConfig.fullName}, every transformation begins with understanding individuality. 
               We blend precision techniques, premium products, and modern artistry to create 
               looks that feel effortless, elegant, and uniquely personal.
             </p>
