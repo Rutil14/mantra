@@ -1,23 +1,23 @@
 // Salon Configuration - Easy to customize
 export const salonConfig = {
   // Branding
-  name: "Legend",
-  tagline: "Unisex Salon",
-  fullName: "LEGEND unisex salon",
+  name: "Shekhar",
+  tagline: "Unisex Salon & Academy",
+  fullName: "Shekhar Unisex Salon & Academy",
   description: "Hair is not merely styled. It is thoughtfully designed.",
   heroDescription: "Experience the epitome of luxury hair and beauty services in an atmosphere designed to inspire and transform.",
   
   // Contact
-  phone: "+91 9911691417",
-  email: "hello@legendsalon.com",
-  address: "SHOP No.L 1-2, PINK TOWN, U-25 Rd, DLF Phase 3, Sector 24, Gurugram, Haryana 122002",
+  phone: "+91 9021425152",
+  email: "hello@shekharsalon.com",
+  address: "Pundlik Nagar Rd, Near Ch. Shivaji Putala, Chhatrapati Sambhajinagar, Maharashtra 431009",
   
   // Social Media
   social: {
-    instagram: "https://www.instagram.com/legend_salons/?hl=en",
-    facebook: "https://facebook.com/legendsalon",
-    whatsapp: "https://wa.me/919911691417",
-    googleReviews: "https://g.page/legendsalon",
+    instagram: "https://www.instagram.com/shekhar_unisex_salon/?hl=en",
+    facebook: "https://facebook.com/shekharsalon",
+    whatsapp: "https://wa.me/919021425152",
+    googleReviews: "https://g.page/shekharsalon",
   },
   
   // Working Hours
@@ -36,7 +36,7 @@ export const salonConfig = {
     name: "Alexandra Chen",
     title: "Founder & Lead Stylist",
     experience: "15+ years",
-    story: "With over 15 years of experience in the beauty industry and training from the world's most prestigious academies, Alexandra founded LEGEND unisex salon with a singular vision: to create a sanctuary where artistry meets innovation. Her philosophy centers on enhancing each client's natural beauty while providing an experience that transcends the ordinary.",
+    story: "With over 15 years of experience in the beauty industry and training from the world's most prestigious academies, Alexandra founded Shekhar Unisex Salon & Academy with a singular vision: to create a sanctuary where artistry meets innovation. Her philosophy centers on enhancing each client's natural beauty while providing an experience that transcends the ordinary.",
     achievements: [
       "Celebrity Stylist for Vogue & Harper's Bazaar",
       "Trained at Vidal Sassoon Academy, London",
@@ -45,8 +45,8 @@ export const salonConfig = {
     ],
   },
   
-  // Map Embed (Gurugram, DLF Phase 3 coordinates)
-  mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.28014589255!2d77.0910547!3d28.4861234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d193ef1ef868b%3A0xc3f6a2c222ff47fd!2sU-25%20Rd%2C%20DLF%20Phase%203%2C%20Gurugram%2C%20Haryana!5e0!3m2!1sen!2sin!4v1717245366479!5m2!1sen!2sin",
+  // Map Embed (Chhatrapati Sambhajinagar coordinates)
+  mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3752.195!2d75.3524784!3d19.8710385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdba296f014e7a9%3A0x6fbcd8a6498ec5c2!2sShekhar%20Unisex%20Salon%20%26%20Academy!5e0!3m2!1sen!2sin!4v1717245366479!5m2!1sen!2sin",
 }
 
 // Services Data
@@ -235,7 +235,7 @@ export const testimonials = [
   },
   {
     name: "Falak Shaikh",
-    text: "Absolutely love the service at LEGEND unisex salon! 💇‍♀️ The staff is super friendly, skilled, and always makes sure you leave looking your best. They truly understand what the client wants and deliver it perfectly every time 🌸 professional and polite!",
+    text: "Absolutely love the service at Shekhar Unisex Salon & Academy! 💇‍♀️ The staff is super friendly, skilled, and always makes sure you leave looking your best. They truly understand what the client wants and deliver it perfectly every time 🌸 professional and polite!",
     rating: 5,
     image: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&h=100&fit=crop",
     service: "Hair Color & Balayage",
