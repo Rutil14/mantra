@@ -48,7 +48,7 @@ export function WatchOurStory() {
 
               {/* Bottom Subtle Overlay Bar */}
               <div className="absolute bottom-4 left-6 right-6 flex justify-between text-[10px] tracking-[0.25em] text-cream/70 uppercase">
-                <span>The Factory Experience</span>
+                <span>AJ Makeover Experience</span>
                 <span>02:15</span>
               </div>
             </div>
@@ -68,7 +68,7 @@ export function WatchOurStory() {
             </h2>
             
             <p className="text-muted-foreground text-base md:text-lg leading-relaxed mb-8">
-              Discover the artistry, passion, and transformation journey behind The Factory Salon. 
+              Discover the artistry, passion, and transformation journey behind AJ Makeover Hair & Beauty Salon. 
               Every service is crafted to enhance confidence and celebrate individuality.
             </p>
 
@@ -122,7 +122,7 @@ export function WatchOurStory() {
               <div className="w-full h-full">
                 <iframe
                   src={videoUrl}
-                  title="The Factory Salon Story"
+                  title="AJ Makeover Hair & Beauty Salon Story"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                   allowFullScreen
                   className="w-full h-full border-0"

@@ -1,23 +1,23 @@
 // Salon Configuration - Easy to customize
 export const salonConfig = {
   // Branding
-  name: "The Factory",
-  tagline: "Salon",
-  fullName: "The Factory Salon",
+  name: "AJ Makeover",
+  tagline: "Hair & Beauty Salon",
+  fullName: "AJ Makeover Hair & Beauty Salon",
   description: "Hair is not merely styled. It is thoughtfully designed.",
   heroDescription: "Experience the epitome of luxury hair and beauty services in an atmosphere designed to inspire and transform.",
   
   // Contact
-  phone: "+91 9105070705",
-  email: "hello@thefactorysalon.com",
-  address: "PLOT NO. 59 & 60, 1ST FLOOR, AAI MATA CHOWK, beside HASTI BAKERY, Mahendra Park Society, Parvat Patiya, Surat, Gujarat 395010",
+  phone: "+91 7506632083",
+  email: "hello@ajmakeoversalon.com",
+  address: "no 6 Shop No.01, Kalyan Building, Shop No. 1, Ground Floor, 22/24B Eaarth Pillar, 134, Khadilkar Rd, Khotachiwadi, Ambewadi, Girgaon, Mumbai, Maharashtra 400004",
   
   // Social Media
   social: {
-    instagram: "https://instagram.com/thefactorysalonindia?igshid=ZDdkNTZiNTM=",
-    facebook: "https://facebook.com/thefactorysalonindia",
-    whatsapp: "https://wa.me/919105070705",
-    googleReviews: "https://g.page/thefactorysalonindia",
+    instagram: "https://instagram.com/ajmakeoversalon",
+    facebook: "https://facebook.com/ajmakeoversalon",
+    whatsapp: "https://wa.me/917506632083",
+    googleReviews: "https://g.page/ajmakeoversalon",
   },
   
   // Working Hours
@@ -45,8 +45,8 @@ export const salonConfig = {
     ],
   },
   
-  // Map Embed (Surat, Parvat Patiya coordinates)
-  mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3720.0899017267156!2d72.8687786!3d21.1886121!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04fbc55555555%3A0x7d6f555555555555!2sAai%20Mata%20Chowk!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
+  // Map Embed (Mumbai, Girgaon coordinates)
+  mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.9682701764654!2d72.8183204!3d18.9548975!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7cf1cf305d4df%3A0xcbf78864700bead9!2sKhadilkar%20Rd%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
 }
 
 // Services Data
@@ -235,7 +235,7 @@ export const testimonials = [
   },
   {
     name: "Falak Shaikh",
-    text: "Absolutely love the service at Blonde Me Salon! 💇‍♀️ The staff is super friendly, skilled, and always makes sure you leave looking your best. They truly understand what the client wants and deliver it perfectly every time 🌸 professional and polite!",
+    text: "Absolutely love the service at AJ Makeover Salon! 💇‍♀️ The staff is super friendly, skilled, and always makes sure you leave looking your best. They truly understand what the client wants and deliver it perfectly every time 🌸 professional and polite!",
     rating: 5,
     image: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&h=100&fit=crop",
     service: "Hair Color & Balayage",
