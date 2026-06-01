@@ -1,0 +1,240 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+/* Theme: Luxury Black & Gold (Default) */
+:root {
+  --background: oklch(0.98 0.005 90);
+  --foreground: oklch(0.15 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.15 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.15 0 0);
+  --primary: oklch(0.12 0 0);
+  --primary-foreground: oklch(0.98 0.005 90);
+  --secondary: oklch(0.95 0.01 90);
+  --secondary-foreground: oklch(0.15 0 0);
+  --muted: oklch(0.95 0.01 90);
+  --muted-foreground: oklch(0.45 0 0);
+  --accent: oklch(0.75 0.15 85);
+  --accent-foreground: oklch(0.12 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(0.88 0.01 90);
+  --input: oklch(0.92 0.01 90);
+  --ring: oklch(0.75 0.15 85);
+  --radius: 0.5rem;
+  
+  /* Salon-specific tokens */
+  --gold: oklch(0.75 0.15 85);
+  --gold-light: oklch(0.85 0.12 85);
+  --gold-dark: oklch(0.60 0.18 85);
+  --cream: oklch(0.98 0.005 90);
+  --charcoal: oklch(0.20 0 0);
+}
+
+.dark {
+  --background: oklch(0.10 0 0);
+  --foreground: oklch(0.98 0.005 90);
+  --card: oklch(0.14 0 0);
+  --card-foreground: oklch(0.98 0.005 90);
+  --popover: oklch(0.14 0 0);
+  --popover-foreground: oklch(0.98 0.005 90);
+  --primary: oklch(0.75 0.15 85);
+  --primary-foreground: oklch(0.10 0 0);
+  --secondary: oklch(0.20 0 0);
+  --secondary-foreground: oklch(0.98 0.005 90);
+  --muted: oklch(0.20 0 0);
+  --muted-foreground: oklch(0.65 0 0);
+  --accent: oklch(0.75 0.15 85);
+  --accent-foreground: oklch(0.10 0 0);
+  --destructive: oklch(0.5 0.2 25);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(0.25 0 0);
+  --input: oklch(0.20 0 0);
+  --ring: oklch(0.75 0.15 85);
+  
+  --gold: oklch(0.80 0.15 85);
+  --gold-light: oklch(0.88 0.10 85);
+  --gold-dark: oklch(0.65 0.18 85);
+  --cream: oklch(0.98 0.005 90);
+  --charcoal: oklch(0.10 0 0);
+}
+
+/* Theme: Modern White & Rose Gold */
+.theme-rose-gold {
+  --background: oklch(0.99 0 0);
+  --foreground: oklch(0.20 0 0);
+  --primary: oklch(0.15 0 0);
+  --primary-foreground: oklch(0.99 0 0);
+  --accent: oklch(0.78 0.08 25);
+  --accent-foreground: oklch(0.15 0 0);
+  --ring: oklch(0.78 0.08 25);
+  
+  --gold: oklch(0.78 0.08 25);
+  --gold-light: oklch(0.88 0.05 25);
+  --gold-dark: oklch(0.65 0.12 25);
+}
+
+/* Theme: Dark Premium */
+.theme-dark-premium {
+  --background: oklch(0.08 0 0);
+  --foreground: oklch(0.95 0 0);
+  --card: oklch(0.12 0 0);
+  --card-foreground: oklch(0.95 0 0);
+  --primary: oklch(0.95 0 0);
+  --primary-foreground: oklch(0.08 0 0);
+  --accent: oklch(0.70 0.12 85);
+  --accent-foreground: oklch(0.08 0 0);
+  --border: oklch(0.20 0 0);
+  --muted: oklch(0.15 0 0);
+  --muted-foreground: oklch(0.60 0 0);
+  
+  --gold: oklch(0.70 0.12 85);
+  --gold-light: oklch(0.80 0.10 85);
+  --gold-dark: oklch(0.55 0.15 85);
+}
+
+/* Theme: Feminine Beauty */
+.theme-feminine {
+  --background: oklch(0.98 0.01 350);
+  --foreground: oklch(0.25 0.02 350);
+  --primary: oklch(0.45 0.12 350);
+  --primary-foreground: oklch(0.98 0 0);
+  --accent: oklch(0.75 0.10 350);
+  --accent-foreground: oklch(0.25 0.02 350);
+  --ring: oklch(0.75 0.10 350);
+  
+  --gold: oklch(0.75 0.10 350);
+  --gold-light: oklch(0.88 0.06 350);
+  --gold-dark: oklch(0.55 0.15 350);
+}
+
+@theme inline {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-mono: ui-monospace, monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-gold-dark: var(--gold-dark);
+  --color-cream: var(--cream);
+  --color-charcoal: var(--charcoal);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply bg-background scroll-smooth overflow-x-hidden;
+  }
+  body {
+    @apply bg-background text-foreground antialiased overflow-x-hidden;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gold);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold-dark);
+}
+
+/* Selection */
+::selection {
+  background: var(--gold);
+  color: var(--background);
+}
+
+/* Smooth scroll with Lenis */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+/* Text balance for headings */
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* Premium Infinite Marquee Animation */
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-container {
+  overflow: hidden;
+  width: 100%;
+  display: flex;
+  position: relative;
+}
+
+.marquee-content {
+  display: flex;
+  gap: 1.5rem;
+  width: max-content;
+  animation: marquee 35s linear infinite;
+}
+
+.marquee-container:hover .marquee-content {
+  animation-play-state: paused;
+}
