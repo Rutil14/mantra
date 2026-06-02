@@ -1,23 +1,23 @@
 // Salon Configuration - Easy to customize
 export const salonConfig = {
   // Branding
-  name: "Shekhar",
-  tagline: "Unisex Salon & Academy",
-  fullName: "Shekhar Unisex Salon & Academy",
+  name: "BLENCI",
+  tagline: "Beauty Salon For Women",
+  fullName: "BLENCI - Beauty Salon For Women",
   description: "Hair is not merely styled. It is thoughtfully designed.",
   heroDescription: "Experience the epitome of luxury hair and beauty services in an atmosphere designed to inspire and transform.",
   
   // Contact
-  phone: "+91 9021425152",
-  email: "hello@shekharsalon.com",
-  address: "Pundlik Nagar Rd, Near Ch. Shivaji Putala, Chhatrapati Sambhajinagar, Maharashtra 431009",
+  phone: "09974241460",
+  email: "hello@blencisalon.com",
+  address: "Raju Complex, 3, Gurukul Rd, above Aunty de Paratha, opp. Janta Ice Cream, Memnagar, Ahmedabad, Gujarat 380052",
   
   // Social Media
   social: {
-    instagram: "https://www.instagram.com/shekhar_unisex_salon/?hl=en",
-    facebook: "https://facebook.com/shekharsalon",
-    whatsapp: "https://wa.me/919021425152",
-    googleReviews: "https://g.page/shekharsalon",
+    instagram: "https://www.instagram.com/blenci_beauty_salon/",
+    facebook: "https://facebook.com/blencisalon",
+    whatsapp: "https://wa.me/919974241460",
+    googleReviews: "https://g.page/blencisalon",
   },
   
   // Working Hours
@@ -36,7 +36,7 @@ export const salonConfig = {
     name: "Alexandra Chen",
     title: "Founder & Lead Stylist",
     experience: "15+ years",
-    story: "With over 15 years of experience in the beauty industry and training from the world's most prestigious academies, Alexandra founded Shekhar Unisex Salon & Academy with a singular vision: to create a sanctuary where artistry meets innovation. Her philosophy centers on enhancing each client's natural beauty while providing an experience that transcends the ordinary.",
+    story: "With over 15 years of experience in the beauty industry and training from the world's most prestigious academies, Alexandra founded BLENCI - Beauty Salon For Women with a singular vision: to create a sanctuary where artistry meets innovation. Her philosophy centers on enhancing each client's natural beauty while providing an experience that transcends the ordinary.",
     achievements: [
       "Celebrity Stylist for Vogue & Harper's Bazaar",
       "Trained at Vidal Sassoon Academy, London",
@@ -45,8 +45,8 @@ export const salonConfig = {
     ],
   },
   
-  // Map Embed (Chhatrapati Sambhajinagar coordinates)
-  mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3752.195!2d75.3524784!3d19.8710385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdba296f014e7a9%3A0x6fbcd8a6498ec5c2!2sShekhar%20Unisex%20Salon%20%26%20Academy!5e0!3m2!1sen!2sin!4v1717245366479!5m2!1sen!2sin",
+  // Map Embed (Ahmedabad coordinates / address search embed)
+  mapEmbed: "https://maps.google.com/maps?q=Raju%20Complex%2C%203%2C%20Gurukul%20Rd%2C%20above%20Aunty%20de%20Paratha%2C%20opp.%20Janta%20Ice%20Cream%2C%20Memnagar%2C%20Ahmedabad%2C%20Gujarat%20380052&t=&z=17&ie=UTF8&iwloc=&output=embed",
 }
 
 // Services Data
@@ -235,7 +235,7 @@ export const testimonials = [
   },
   {
     name: "Falak Shaikh",
-    text: "Absolutely love the service at Shekhar Unisex Salon & Academy! 💇‍♀️ The staff is super friendly, skilled, and always makes sure you leave looking your best. They truly understand what the client wants and deliver it perfectly every time 🌸 professional and polite!",
+    text: "Absolutely love the service at BLENCI - Beauty Salon For Women! 💇‍♀️ The staff is super friendly, skilled, and always makes sure you leave looking your best. They truly understand what the client wants and deliver it perfectly every time 🌸 professional and polite!",
     rating: 5,
     image: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&h=100&fit=crop",
     service: "Hair Color & Balayage",

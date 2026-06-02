@@ -97,7 +97,7 @@ export function Contact() {
             transition={{ delay: 0.2 }}
             className="max-w-2xl mx-auto text-muted-foreground"
           >
-            Located in the heart of Beverly Hills, our studio offers a tranquil escape 
+            Located in the heart of Memnagar, Ahmedabad, our studio offers a tranquil escape 
             from the everyday.
           </motion.p>
         </div>
