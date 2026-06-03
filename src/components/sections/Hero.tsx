@@ -214,7 +214,7 @@ export function Hero() {
         className="hidden lg:block absolute left-8 top-1/2 -translate-y-1/2"
       >
         <p className="text-[10px] tracking-[0.4em] uppercase text-muted-foreground -rotate-90 origin-center whitespace-nowrap">
-          Est. 2011 &mdash; Ahmedabad
+          Est. 2011 &mdash; Vadodara
         </p>
       </motion.div>
 

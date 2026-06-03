@@ -1,23 +1,23 @@
 // Salon Configuration - Easy to customize
 export const salonConfig = {
   // Branding
-  name: "Jawed Habib",
-  tagline: "Hair & Beauty Salon",
-  fullName: "Jawed Habib Hair and Beauty Salon",
+  name: "Beautymanntra",
+  tagline: "Unisex Salon & Spa",
+  fullName: "Beautymanntra Unisex Salon & Spa",
   description: "Hair is not merely styled. It is thoughtfully designed.",
   heroDescription: "Experience the epitome of luxury hair and beauty services in an atmosphere designed to inspire and transform.",
   
   // Contact
-  phone: "09099857060",
-  email: "hello@jawedhabibgota.com",
-  address: "1st Floor, Shop No.111, ETC Shakti Complex, NR Vandematram Cross Rd, above Titan World, Janta Nagar, Gota, Ahmedabad, Gujarat 382481",
+  phone: "7863811538",
+  email: "hello@beautymanntra.com",
+  address: "GF-3, Yajman Complex, Vasna Rd, opp. Kalyan Party Plot, Sunrise Park, Ashwamegh Nagar, Saiyed Vasna, Vadodara, Gujarat 390020",
   
   // Social Media
   social: {
-    instagram: "https://www.instagram.com/jawedhabibahmedabad/?hl=en",
-    facebook: "https://facebook.com/jawedhabibgota",
-    whatsapp: "https://wa.me/919099857060",
-    googleReviews: "https://g.page/jawedhabibgota",
+    instagram: "https://www.instagram.com/beautymanntra/",
+    facebook: "https://facebook.com/beautymanntra",
+    whatsapp: "https://wa.me/917863811538",
+    googleReviews: "https://g.page/beautymanntra",
   },
   
   // Working Hours
@@ -36,7 +36,7 @@ export const salonConfig = {
     name: "Alexandra Chen",
     title: "Founder & Lead Stylist",
     experience: "15+ years",
-    story: "With over 15 years of experience in the beauty industry and training from the world's most prestigious academies, Alexandra founded Jawed Habib Hair and Beauty Salon with a singular vision: to create a sanctuary where artistry meets innovation. Her philosophy centers on enhancing each client's natural beauty while providing an experience that transcends the ordinary.",
+    story: "With over 15 years of experience in the beauty industry and training from the world's most prestigious academies, Alexandra founded Beautymanntra Unisex Salon & Spa with a singular vision: to create a sanctuary where artistry meets innovation. Her philosophy centers on enhancing each client's natural beauty while providing an experience that transcends the ordinary.",
     achievements: [
       "Celebrity Stylist for Vogue & Harper's Bazaar",
       "Trained at Vidal Sassoon Academy, London",
@@ -46,7 +46,7 @@ export const salonConfig = {
   },
   
   // Map Embed (Ahmedabad coordinates / address search embed)
-  mapEmbed: "https://maps.google.com/maps?q=Jawed%20Habib%20Hair%20Studio%20ETC%20Shakti%20Complex%20Gota%20Ahmedabad&t=&z=17&ie=UTF8&iwloc=&output=embed",
+  mapEmbed: "https://maps.google.com/maps?q=Beautymanntra%20Unisex%20Salon%20%26%20Spa%20Yajman%20Complex%20Vadodara&t=&z=17&ie=UTF8&iwloc=&output=embed",
 }
 
 // Services Data
@@ -235,7 +235,7 @@ export const testimonials = [
   },
   {
     name: "Falak Shaikh",
-    text: "Absolutely love the service at Jawed Habib Hair and Beauty Salon! 💇‍♀️ The staff is super friendly, skilled, and always makes sure you leave looking your best. They truly understand what the client wants and deliver it perfectly every time 🌸 professional and polite!",
+    text: "Absolutely love the service at Beautymanntra Unisex Salon & Spa! 💇‍♀️ The staff is super friendly, skilled, and always makes sure you leave looking your best. They truly understand what the client wants and deliver it perfectly every time 🌸 professional and polite!",
     rating: 5,
     image: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&h=100&fit=crop",
     service: "Hair Color & Balayage",
