@@ -97,7 +97,7 @@ export function Contact() {
             transition={{ delay: 0.2 }}
             className="max-w-2xl mx-auto text-muted-foreground"
           >
-            Located in the heart of Memnagar, Ahmedabad, our studio offers a tranquil escape 
+            Located in the heart of Gota, Ahmedabad, our studio offers a tranquil escape 
             from the everyday.
           </motion.p>
         </div>
@@ -108,7 +108,7 @@ export function Contact() {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="relative aspect-[4/3] lg:aspect-auto lg:h-full min-h-[400px] bg-muted"
+            className="relative aspect-[4/3] lg:aspect-auto lg:h-full min-h-[400px] bg-muted overflow-hidden group"
           >
             <iframe
               src={salonConfig.mapEmbed}
@@ -120,23 +120,42 @@ export function Contact() {
               referrerPolicy="no-referrer-when-downgrade"
               className="absolute inset-0 grayscale hover:grayscale-0 transition-all duration-500"
             />
+
+            {/* Top-right "View on Google Maps" button */}
+            <a 
+              href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(salonConfig.fullName + ' ' + salonConfig.address)}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="absolute top-4 right-4 bg-background/90 hover:bg-background backdrop-blur-sm border border-border px-3 py-1.5 text-xs text-foreground font-medium flex items-center gap-1.5 shadow-md hover:border-gold hover:text-gold transition-all duration-300 z-10"
+            >
+              <MapPin className="w-3.5 h-3.5 text-gold animate-bounce" />
+              <span>View Larger Map</span>
+            </a>
             
             {/* Overlay with address */}
-            <div className="absolute bottom-4 left-4 right-4 md:right-auto bg-card p-4 md:p-6 border border-border">
+            <a
+              href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(salonConfig.fullName + ' ' + salonConfig.address)}`}
+              target="_blank"
+              rel="noopener noreferrer" 
+              className="absolute bottom-4 left-4 right-4 md:right-auto bg-card hover:bg-card/95 p-4 md:p-6 border border-border hover:border-gold transition-all duration-300 block cursor-pointer group/mapcard shadow-lg z-10"
+            >
               <div className="flex items-start gap-3">
-                <div className="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center shrink-0">
-                  <Navigation className="w-5 h-5 text-gold" />
+                <div className="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center shrink-0 group-hover/mapcard:bg-gold/30 transition-colors">
+                  <Navigation className="w-5 h-5 text-gold group-hover/mapcard:scale-110 transition-transform" />
                 </div>
                 <div>
-                  <p className="text-sm font-medium text-foreground mb-1">
+                  <p className="text-sm font-medium text-foreground mb-1 flex items-center gap-2">
                     {salonConfig.fullName}
+                    <span className="text-[9px] bg-gold/25 text-gold px-1.5 py-0.5 rounded uppercase tracking-wider font-semibold">
+                      Open Map
+                    </span>
                   </p>
-                  <p className="text-xs text-muted-foreground">
+                  <p className="text-xs text-muted-foreground leading-relaxed">
                     {salonConfig.address}
                   </p>
                 </div>
               </div>
-            </div>
+            </a>
           </motion.div>
 
           {/* Contact Info & Hours */}

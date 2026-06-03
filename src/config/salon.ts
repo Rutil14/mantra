@@ -1,23 +1,23 @@
 // Salon Configuration - Easy to customize
 export const salonConfig = {
   // Branding
-  name: "BLENCI",
-  tagline: "Beauty Salon For Women",
-  fullName: "BLENCI - Beauty Salon For Women",
+  name: "Jawed Habib",
+  tagline: "Hair & Beauty Salon",
+  fullName: "Jawed Habib Hair and Beauty Salon",
   description: "Hair is not merely styled. It is thoughtfully designed.",
   heroDescription: "Experience the epitome of luxury hair and beauty services in an atmosphere designed to inspire and transform.",
   
   // Contact
-  phone: "09974241460",
-  email: "hello@blencisalon.com",
-  address: "Raju Complex, 3, Gurukul Rd, above Aunty de Paratha, opp. Janta Ice Cream, Memnagar, Ahmedabad, Gujarat 380052",
+  phone: "09099857060",
+  email: "hello@jawedhabibgota.com",
+  address: "1st Floor, Shop No.111, ETC Shakti Complex, NR Vandematram Cross Rd, above Titan World, Janta Nagar, Gota, Ahmedabad, Gujarat 382481",
   
   // Social Media
   social: {
-    instagram: "https://www.instagram.com/blenci_beauty_salon/",
-    facebook: "https://facebook.com/blencisalon",
-    whatsapp: "https://wa.me/919974241460",
-    googleReviews: "https://g.page/blencisalon",
+    instagram: "https://www.instagram.com/jawedhabibahmedabad/?hl=en",
+    facebook: "https://facebook.com/jawedhabibgota",
+    whatsapp: "https://wa.me/919099857060",
+    googleReviews: "https://g.page/jawedhabibgota",
   },
   
   // Working Hours
@@ -36,7 +36,7 @@ export const salonConfig = {
     name: "Alexandra Chen",
     title: "Founder & Lead Stylist",
     experience: "15+ years",
-    story: "With over 15 years of experience in the beauty industry and training from the world's most prestigious academies, Alexandra founded BLENCI - Beauty Salon For Women with a singular vision: to create a sanctuary where artistry meets innovation. Her philosophy centers on enhancing each client's natural beauty while providing an experience that transcends the ordinary.",
+    story: "With over 15 years of experience in the beauty industry and training from the world's most prestigious academies, Alexandra founded Jawed Habib Hair and Beauty Salon with a singular vision: to create a sanctuary where artistry meets innovation. Her philosophy centers on enhancing each client's natural beauty while providing an experience that transcends the ordinary.",
     achievements: [
       "Celebrity Stylist for Vogue & Harper's Bazaar",
       "Trained at Vidal Sassoon Academy, London",
@@ -46,7 +46,7 @@ export const salonConfig = {
   },
   
   // Map Embed (Ahmedabad coordinates / address search embed)
-  mapEmbed: "https://maps.google.com/maps?q=Raju%20Complex%2C%203%2C%20Gurukul%20Rd%2C%20above%20Aunty%20de%20Paratha%2C%20opp.%20Janta%20Ice%20Cream%2C%20Memnagar%2C%20Ahmedabad%2C%20Gujarat%20380052&t=&z=17&ie=UTF8&iwloc=&output=embed",
+  mapEmbed: "https://maps.google.com/maps?q=Jawed%20Habib%20Hair%20Studio%20ETC%20Shakti%20Complex%20Gota%20Ahmedabad&t=&z=17&ie=UTF8&iwloc=&output=embed",
 }
 
 // Services Data
@@ -235,7 +235,7 @@ export const testimonials = [
   },
   {
     name: "Falak Shaikh",
-    text: "Absolutely love the service at BLENCI - Beauty Salon For Women! 💇‍♀️ The staff is super friendly, skilled, and always makes sure you leave looking your best. They truly understand what the client wants and deliver it perfectly every time 🌸 professional and polite!",
+    text: "Absolutely love the service at Jawed Habib Hair and Beauty Salon! 💇‍♀️ The staff is super friendly, skilled, and always makes sure you leave looking your best. They truly understand what the client wants and deliver it perfectly every time 🌸 professional and polite!",
     rating: 5,
     image: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&h=100&fit=crop",
     service: "Hair Color & Balayage",
